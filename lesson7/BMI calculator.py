@@ -3,7 +3,7 @@ print("                 BMI CALCULATOR            ")
 print("############################################")
 print()
 weight = int(input("Enter your weight in kg:"))
-height = int(input("Enter your height in metres:"))
+height = float(input("Enter your height in metres:"))
 bmi = weight / (height*height)
 
 print()
