@@ -16,24 +16,24 @@ while attempts > 0:
         print("TOO LOW!")
 
         if secret - guess <= 5:
-            print("HOT!")
+            print("FAR!")
         elif secret - guess <= 10:
-            print("WARM!")
+            print("LESS!")
         elif secret - guess <= 20:
-            print("COLD!")
+            print("VERY FAR!")
         else:
-            print("ICE COLD!")
+            print("VERY VERY FAR!")
     else:
         print("TOO HIGH!")
 
         if secret - guess <= 5:
-            print("HOT!")
+            print("FAR!")
         elif secret - guess <= 10:
-            print("WARM!")
+            print("LESS!")
         elif secret - guess <= 20:
-            print("COLD!")
+            print("VERY FAR!")
         else:
-            print("ICE COLD!")
+            print("FAR AWAY!")
 
     attempts -= 1
 
